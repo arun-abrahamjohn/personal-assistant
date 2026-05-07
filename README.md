@@ -2,6 +2,8 @@
 
 A Node.js-based personal assistant toolkit that integrates Google Calendar, Google Tasks, and Telegram automation for daily operations.
 
+<img width="1672" height="941" alt="140a5100-eb09-4a0e-a2f2-298e835bb7a1" src="https://github.com/user-attachments/assets/2081feda-0a58-4ada-a910-8ec0f9b98119" />
+
 ## What this project does
 
 - Reads and manages Google Calendar events via scriptable commands.
